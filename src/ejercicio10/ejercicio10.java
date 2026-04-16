@@ -2,8 +2,6 @@ package ejercicio10;
 
 import java.util.Scanner;
 
-import jdk.internal.misc.FileSystemOption;
-
 public class ejercicio10 {
 
 	static Scanner entrada = new Scanner (System.in);

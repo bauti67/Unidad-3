@@ -12,8 +12,6 @@ public class ejercicio9 {
 		static char opcion='n';
 		
 	public static void main (String[] args) {
-
-		mostrarMejorPuntaje();
 		
 		do{
 			mostrarMenu();
