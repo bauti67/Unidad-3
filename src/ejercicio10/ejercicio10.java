@@ -39,6 +39,7 @@ public class ejercicio10 {
 		}
 		
 	}
+	
 	private static void imprimirEtiqueta(String nombre, double precio) {
 		System.out.println("PRODUCTO: " + nombre );
 		System.out.println("PRECIO: $" + precio );
