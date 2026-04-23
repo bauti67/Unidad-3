@@ -10,8 +10,7 @@ public class ejercicio13 {
 		
 		System.out.println("Ingrese una frase");
 		String frase = entrada.nextLine().toLowerCase();
-		
-	
+			
 		int vocalesFinal = contarVocales(frase);
 		System.out.println("La cantidad de vocales es: " + vocalesFinal);
 		
@@ -34,12 +33,7 @@ public class ejercicio13 {
 			
 			return sumaVocales;
 		
-	}
-		
-		
+	}		
 		
 	}
-
-
-
 
